@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cannabis (Marihuana) — ¡Sí te daña!</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #d7f0d3; /* verde claro */
+      color: #1f3322;
+    }
+
+    header {
+      background-color: #2d6a4f; /* verde oscuro */
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    /* Ícono de hamburguesa */
+    .hamburger-icon {
+      display: block;
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      z-index: 1000;
+      background: none;
+      border: none;
+      font-size: 30px;
+      cursor: pointer;
+      color: white;
+    }
+
+    /* Menú lateral */
+    .menu-nav {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: 250px;
+      height: 100%;
+      background-color: #1f3322;
+      z-index: 999;
+      transform: translateX(100%);
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .menu-nav.active {
+      transform: translateX(0);
+    }
+
+    .menu-nav ul {
+      list-style: none;
+      padding: 70px 0 0 0;
+      margin: 0;
+    }
+
+    .menu-nav li a {
+      display: block;
+      padding: 15px 20px;
+      text-decoration: none;
+      color: white;
+      border-bottom: 1px solid #48624d;
+    }
+
+    .menu-nav li a:hover {
+      background-color: #48624d;
+    }
+
+    main {
+      padding: 20px;
+      max-width: 800px;
+      margin: 80px auto;
+      background-color: rgba(255,255,255,0.9);
+      border-radius: 10px;
+    }
+
+    h2 {
+      color: #2d6a4f;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #2d6a4f;
+      padding: 1rem;
+      color: #1f3322;
+    }
+
+    img {
+      width: 100%;
+      max-width: 500px;
+      display: block;
+      margin: 10px auto;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Cannabis (Marihuana) — ¡Sí te daña!</h1>
+  </header>
+
+  <button id="menu-btn" class="hamburger-icon">☰</button>
+
+  <nav id="menu" class="menu-nav">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="fentanilo.html">Fentanilo</a></li>
+      <li><a href="metanfetamina.html">Metanfetamina</a></li>
+      <li><a href="vapeadores.html">Vapeadores</a></li>
+      <li><a href="cannabis.html">Cannabis</a></li>
+      <li><a href="tabaco.html">Tabaco</a></li>
+      <li><a href="alcohol.html">Alcohol</a></li>
+      <li><a href="benzodiacepinas.html">Benzodiacepinas</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>¿Qué es el cannabis?</h2>
+    <p>El cannabis, también conocido como marihuana, es una droga proveniente de la planta *Cannabis sativa*. Contiene THC, una sustancia que altera el funcionamiento del cerebro y puede causar dependencia.</p>
+
+    <h3>Efectos del consumo</h3>
+    <ul>
+      <li>Dificultades de memoria y concentración.</li>
+      <li>Alteraciones en el estado de ánimo y la coordinación.</li>
+      <li>Problemas respiratorios si se fuma.</li>
+      <li>Riesgo de desarrollar adicción.</li>
+    </ul>
+
+    <img src="cannabis1.jpg" alt="Hoja de marihuana">
+    <img src="cannabis2.jpg" alt="Efectos del consumo de cannabis">
+
+    <p>Aunque algunos la consideran “natural”, la marihuana afecta la mente y el cuerpo. Su consumo constante puede generar dependencia y afectar tu desarrollo personal y social.</p>
+  </main>
+
+  <footer>
+    <p>Material educativo — Tu bienestar vale más que un momento de curiosidad. ¡Cuídate!</p>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+    menuBtn.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

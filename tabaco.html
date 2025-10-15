@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabaco — ¡Te afecta a ti y a todos!</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f1e1d1; /* beige claro */
+      color: #2b1e14;
+    }
+
+    header {
+      background-color: #7b3b3b; /* marrón rojizo */
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    /* Ícono de hamburguesa */
+    .hamburger-icon {
+      display: block;
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      z-index: 1000;
+      background: none;
+      border: none;
+      font-size: 30px;
+      cursor: pointer;
+      color: white;
+    }
+
+    /* Menú lateral */
+    .menu-nav {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: 250px;
+      height: 100%;
+      background-color: #2a2829;
+      z-index: 999;
+      transform: translateX(100%);
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .menu-nav.active {
+      transform: translateX(0);
+    }
+
+    .menu-nav ul {
+      list-style: none;
+      padding: 70px 0 0 0;
+      margin: 0;
+    }
+
+    .menu-nav li a {
+      display: block;
+      padding: 15px 20px;
+      text-decoration: none;
+      color: white;
+      border-bottom: 1px solid #555;
+    }
+
+    .menu-nav li a:hover {
+      background-color: #555;
+    }
+
+    main {
+      padding: 20px;
+      max-width: 800px;
+      margin: 80px auto;
+      background-color: rgba(255,255,255,0.9);
+      border-radius: 10px;
+    }
+
+    h2 {
+      color: #7b3b3b;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #7b3b3b;
+      padding: 1rem;
+      color: #2b1e14;
+    }
+
+    img {
+      width: 100%;
+      max-width: 500px;
+      display: block;
+      margin: 10px auto;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Tabaco — ¡Te afecta a ti y a todos!</h1>
+  </header>
+
+  <button id="menu-btn" class="hamburger-icon">☰</button>
+
+  <nav id="menu" class="menu-nav">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="fentanilo.html">Fentanilo</a></li>
+      <li><a href="metanfetamina.html">Metanfetamina</a></li>
+      <li><a href="vapeadores.html">Vapeadores</a></li>
+      <li><a href="cannabis.html">Cannabis</a></li>
+      <li><a href="tabaco.html">Tabaco</a></li>
+      <li><a href="alcohol.html">Alcohol</a></li>
+      <li><a href="benzodiacepinas.html">Benzodiacepinas</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>¿Qué es el tabaco?</h2>
+    <p>El tabaco es una sustancia vegetal que contiene nicotina, un químico altamente adictivo. Su consumo en cigarrillos, puros o pipas causa graves daños a la salud de quien fuma y de las personas que lo rodean.</p>
+
+    <h3>Consecuencias del consumo</h3>
+    <ul>
+      <li>Cáncer de pulmón, garganta y boca.</li>
+      <li>Problemas cardíacos y respiratorios.</li>
+      <li>Adicción a la nicotina.</li>
+      <li>Contaminación del aire y daño a quienes inhalan el humo ajeno.</li>
+    </ul>
+
+    <img src="tabaco1.jpg" alt="Cigarrillos encendidos">
+    <img src="tabaco2.jpg" alt="Efectos del tabaco en los pulmones">
+
+    <p>El tabaco no solo daña al fumador, también afecta a las personas a su alrededor. Dejarlo mejora la salud, el bienestar y el ambiente familiar.</p>
+  </main>
+
+  <footer>
+    <p>Material educativo — Respirar aire limpio es un derecho. ¡No fumes ni dejes que fumen cerca!</p>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+    menuBtn.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

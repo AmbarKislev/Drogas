@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fentanilo — ¡A la primera te mata!</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4d6d6; /* fondo claro rosado */
+      color: #2a2829;
+    }
+
+    header {
+      background-color: #7b3b3b; /* rojo oscuro */
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    /* Ícono de hamburguesa */
+    .hamburger-icon {
+      display: block;
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      z-index: 1000;
+      background: none;
+      border: none;
+      font-size: 30px;
+      cursor: pointer;
+      color: white;
+    }
+
+    /* Menú lateral */
+    .menu-nav {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: 250px;
+      height: 100%;
+      background-color: #333;
+      z-index: 999;
+      transform: translateX(100%);
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .menu-nav.active {
+      transform: translateX(0);
+    }
+
+    .menu-nav ul {
+      list-style: none;
+      padding: 70px 0 0 0;
+      margin: 0;
+    }
+
+    .menu-nav li a {
+      display: block;
+      padding: 15px 20px;
+      text-decoration: none;
+      color: white;
+      border-bottom: 1px solid #555;
+    }
+
+    .menu-nav li a:hover {
+      background-color: #555;
+    }
+
+    main {
+      padding: 20px;
+      max-width: 800px;
+      margin: 80px auto;
+      background-color: rgba(255,255,255,0.8);
+      border-radius: 10px;
+    }
+
+    h2 {
+      color: #7b3b3b;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #7b3b3b;
+      padding: 1rem;
+      color: #2a2829;
+    }
+
+    img {
+      width: 100%;
+      max-width: 500px;
+      display: block;
+      margin: 10px auto;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Fentanilo — ¡A la primera te mata!</h1>
+  </header>
+
+  <button id="menu-btn" class="hamburger-icon">☰</button>
+
+  <nav id="menu" class="menu-nav">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="fentanilo.html">Fentanilo</a></li>
+      <li><a href="metanfetamina.html">Metanfetamina</a></li>
+      <li><a href="vapeadores.html">Vapeadores</a></li>
+      <li><a href="cannabis.html">Cannabis</a></li>
+      <li><a href="tabaco.html">Tabaco</a></li>
+      <li><a href="alcohol.html">Alcohol</a></li>
+      <li><a href="benzodiacepinas.html">Benzodiacepinas</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>¿Qué es el fentanilo?</h2>
+    <p>El fentanilo es un opioide sintético extremadamente potente. Su poder es tal que una pequeña cantidad puede ser mortal. Se usa en medicina bajo estricta supervisión, pero su uso ilegal está provocando miles de muertes.</p>
+
+    <h3>Riesgos principales</h3>
+    <ul>
+      <li>Altera el sistema nervioso central.</li>
+      <li>Provoca depresión respiratoria (dificultad para respirar).</li>
+      <li>Alta posibilidad de sobredosis incluso al primer contacto.</li>
+      <li>Altamente adictivo.</li>
+    </ul>
+
+    <img src="fentanilo.jpg" alt="Imagen del fentanilo">
+    <img src="fentanilo2.jpg" alt="Ejemplo del riesgo del fentanilo">
+
+    <p>Evita cualquier contacto con sustancias desconocidas. Una sola dosis puede ser suficiente para causar la muerte. ¡La prevención es la mejor defensa!</p>
+  </main>
+
+  <footer>
+    <p>Material educativo — Busca ayuda profesional o acude a un adulto de confianza si necesitas orientación.</p>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+
+    menuBtn.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

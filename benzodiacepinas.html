@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benzodiacepinas — ¡No son un juego!</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #d7eaf4; /* azul muy claro */
+      color: #1f2a35;
+    }
+
+    header {
+      background-color: #668284; /* azul grisáceo */
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    /* Ícono de hamburguesa */
+    .hamburger-icon {
+      display: block;
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      z-index: 1000;
+      background: none;
+      border: none;
+      font-size: 30px;
+      cursor: pointer;
+      color: white;
+    }
+
+    /* Menú lateral */
+    .menu-nav {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: 250px;
+      height: 100%;
+      background-color: #2a2829;
+      z-index: 999;
+      transform: translateX(100%);
+      transition: transform 0.3s ease-in-out;
+    }
+
+    .menu-nav.active {
+      transform: translateX(0);
+    }
+
+    .menu-nav ul {
+      list-style: none;
+      padding: 70px 0 0 0;
+      margin: 0;
+    }
+
+    .menu-nav li a {
+      display: block;
+      padding: 15px 20px;
+      text-decoration: none;
+      color: white;
+      border-bottom: 1px solid #555;
+    }
+
+    .menu-nav li a:hover {
+      background-color: #555;
+    }
+
+    main {
+      padding: 20px;
+      max-width: 800px;
+      margin: 80px auto;
+      background-color: rgba(255,255,255,0.9);
+      border-radius: 10px;
+    }
+
+    h2 {
+      color: #668284;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #668284;
+      padding: 1rem;
+      color: #1f2a35;
+    }
+
+    img {
+      width: 100%;
+      max-width: 500px;
+      display: block;
+      margin: 10px auto;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Benzodiacepinas — ¡No son un juego!</h1>
+  </header>
+
+  <button id="menu-btn" class="hamburger-icon">☰</button>
+
+  <nav id="menu" class="menu-nav">
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="fentanilo.html">Fentanilo</a></li>
+      <li><a href="metanfetamina.html">Metanfetamina</a></li>
+      <li><a href="vapeadores.html">Vapeadores</a></li>
+      <li><a href="cannabis.html">Cannabis</a></li>
+      <li><a href="tabaco.html">Tabaco</a></li>
+      <li><a href="alcohol.html">Alcohol</a></li>
+      <li><a href="benzodiacepinas.html">Benzodiacepinas</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>¿Qué son las benzodiacepinas?</h2>
+    <p>Las benzodiacepinas son medicamentos usados para tratar ansiedad, insomnio o convulsiones. Sin embargo, su uso indebido o recreativo puede generar dependencia y efectos graves en la salud.</p>
+
+    <h3>Riesgos del consumo</h3>
+    <ul>
+      <li>Somnolencia extrema y pérdida de coordinación.</li>
+      <li>Dependencia física y psicológica.</li>
+      <li>Confusión, memoria alterada y disminución de la función cognitiva.</li>
+      <li>Riesgo de sobredosis, especialmente al combinarlas con alcohol u otras drogas.</li>
+    </ul>
+
+    <img src="benzodiacepinas1.jpg" alt="Pastillas de benzodiacepinas">
+    <img src="benzodiacepinas2.jpg" alt="Efectos negativos de las benzodiacepinas">
+
+    <p>Las benzodiacepinas solo deben consumirse bajo supervisión médica. No tomes medicación ajena ni las uses por curiosidad o diversión.</p>
+  </main>
+
+  <footer>
+    <p>Material educativo — Tu seguridad y salud mental son importantes. ¡Infórmate antes de consumir!</p>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+    menuBtn.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
